@@ -22,19 +22,21 @@ body{
 }
 .item{
     display: flex;
-    height: 100px;
+    aspect-ratio: 16 / 9;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     border: 1px solid black;
-    padding: 30px;
+    /* padding: 30px; */
     overflow: hidden;
 }
 .item:nth-child(1){
     background: url(1.jpg);
+    background-size: 100% auto;
 }
 .item:nth-child(2){
     background: url(2.jpg);
+    background-size: 100% auto;
 }
 .item:nth-child(1){
     background: url(1.jpg);
