@@ -1,0 +1,50 @@
+header{
+    font-size: 50px;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    /* height: 100px; */
+    font-family: 'Bitcount Prop Single', monospace;
+}
+body{
+    background-color: #f0f0f0;
+}
+.search{
+    width: 80px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+.item{
+    display: flex;
+    height: 100px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    padding: 30px;
+    overflow: hidden;
+}
+.item:nth-child(1){
+    background: url(1.jpg);
+}
+.item:nth-child(2){
+    background: url(2.jpg);
+}
+.item:nth-child(1){
+    background: url(1.jpg);
+}
+.item:nth-child(1){
+    background: url(1.jpg);
+}
+.item:nth-child(1){
+    background: url(1.jpg);
+}
+.item:nth-child(1){
+    background: url(1.jpg);
+}
